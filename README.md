@@ -1,4 +1,4 @@
-# Zomato Delivery Analytics | Excel & Power BI
+# Zomato Delivery Operations Analytics | Excel & Power BI
 
 An end-to-end data analytics project exploring Zomato delivery operations through Microsoft Excel and Power BI. The project includes in-depth analysis, PivotTables, charts, an Excel dashboard, and a four-page interactive Power BI dashboard.
 
