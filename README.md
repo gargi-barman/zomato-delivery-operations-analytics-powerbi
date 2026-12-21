@@ -18,9 +18,9 @@ Dataset size: 45,584 orders
 
 | File | Description |
 |---|---|
-| `Zomato_Delivery_Analytics.xlsx` | Original Excel analytics project containing analysis, PivotTables, charts, and dashboard. |
-| `Zomato_Delivery_Analytics_Dashboard.pbix` | Four-page interactive Power BI dashboard. |
-| `Zomato_Delivery_Analytics_Dashboard.pdf` | PDF export of the Power BI dashboard for easy viewing. |
+| `Zomato_Delivery_Operations_Analytics.xlsx` | Original Excel analytics project containing analysis, PivotTables, charts, and dashboard. |
+| `Zomato_Delivery_Operations_Analytics_Dashboard.pbix` | Four-page interactive Power BI dashboard. |
+| `Zomato_Delivery_Operations_Analytics_Dashboard.pdf` | PDF export of the Power BI dashboard for easy viewing. |
 
 ## Dashboard Overview
 
