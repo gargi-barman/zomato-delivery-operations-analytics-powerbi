@@ -11,6 +11,9 @@ The original Excel project involved data preparation, in-depth analysis using Pi
 Building upon that work, the cleaned dataset and supporting analytical tables were imported into Power BI to further explore the data through a multi-page interactive dashboard.
 
 This progression allowed me to extend the original analysis, develop additional DAX measures, establish data relationships, and create a more comprehensive visual exploration of delivery performance, SLA adherence, vehicle efficiency, and external risk factors.
+
+Dataset size: 45,584 orders
+
 ## Project Files
 
 | File | Description |
@@ -33,7 +36,7 @@ Provides a high-level summary of delivery operations and overall performance.
 - SLA Status Distribution
 - SLA-Eligible Orders by City Type
 
-![Executive Overview](Dashboard_Screenshots/Page_1_Executive_Overview.png)
+![Executive Overview](./Page_1_Executive_Overview.png)
 
 ### Page 2 — Delivery Performance
 Examines delivery efficiency across operational segments.
@@ -47,7 +50,7 @@ Examines delivery efficiency across operational segments.
 - Electric Scooter performance spotlight
 - Motorcycle performance warning
 
-![Delivery Performance](Dashboard_Screenshots/Page_2_Delivery_Performance.png)
+![Delivery Performance](./Page_2_Delivery_Performance.png)
 
 ### Page 3 — Risk & External Conditions
 Explores how external conditions relate to delivery performance.
@@ -58,12 +61,12 @@ Explores how external conditions relate to delivery performance.
 - Average Delivery Time — Festival vs Non-Festival
 - Key operational insights
 
-![Risk and External Conditions](Dashboard_Screenshots/Page_3_Risk_Conditions.png)
+![Risk and External Conditions](./Page_3_Risk_Conditions.png)
 
 ### Page 4 — Dataset Info & Methodology
 Documents the analytical approach, missing information, assumptions, and limitations.
 
-![Dataset Info and Methodology](Dashboard_Screenshots/Page_4_Data_Methodology.png)
+![Dataset Info and Methodology](./Page_4_Data_Methodology.png)
 
 ## Key Performance Indicators
 
@@ -169,3 +172,6 @@ Observed relationships indicate associations, not necessarily causation. Other o
 The objective of this project is to transform delivery data into meaningful operational insights through in-depth analysis, data modelling, and interactive visualizations.
 
 By combining Excel and Power BI, the project demonstrates an end-to-end analytical workflow, from detailed spreadsheet-based analysis to a multi-page business intelligence dashboard.
+
+
+***Built by Gargi Barman***
