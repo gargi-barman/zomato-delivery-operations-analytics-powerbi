@@ -162,7 +162,6 @@ Observed relationships indicate associations, not necessarily causation. Other o
 - Microsoft Excel
 - Microsoft Power BI
 - DAX (Data Analysis Expressions)
-- PivotTables
 - Data Modelling
 - Data Visualization
 
