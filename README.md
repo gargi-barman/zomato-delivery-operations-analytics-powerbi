@@ -4,7 +4,7 @@ An end-to-end data analytics project exploring Zomato delivery operations throug
 
 ## Project Background
 
-This project is an extension of my earlier **Zomato Delivery Analytics project developed in Microsoft Excel**.
+This project is an extension of my earlier **Zomato Delivery Operations Analytics project developed in Microsoft Excel**.
 
 The original Excel project involved data preparation, in-depth analysis using PivotTables and charts, and the development of an Excel dashboard to explore delivery operations and performance.
 
