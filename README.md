@@ -18,9 +18,9 @@ Dataset size: 45,584 orders
 
 | File | Description |
 |---|---|
-| `Zomato_Delivery_Operations_Analytics.xlsx` | Original Excel analytics project containing analysis, PivotTables, charts, and dashboard. |
-| `Zomato_Delivery_Operations_Analytics_Dashboard.pbix` | Four-page interactive Power BI dashboard. |
-| `Zomato_Delivery_Operations_Analytics_Dashboard.pdf` | PDF export of the Power BI dashboard for easy viewing. |
+| [Zomato_Delivery_Operations_Analytics.xlsx](Zomato_Delivery_Operations_Analytics.xlsx)| Original Excel analytics project containing analysis, PivotTables, charts, and dashboard. |
+| [Zomato_Delivery_Operations_Analytics_Dashboard.pbix](Zomato_Delivery_Operations_Analytics_Dashboard.pbix) | Four-page interactive Power BI dashboard. |
+| [Zomato_Delivery_Operations_Analytics_Dashboard.pdf](Zomato_Delivery_Operations_Analytics_Dashboard.pdf) | PDF export of the Power BI dashboard for easy viewing. |
 
 ## Dashboard Overview
 
@@ -80,11 +80,10 @@ Documents the analytical approach, missing information, assumptions, and limitat
 | Average Delivery Time | 26.29 minutes |
 
 ## Key Findings
-
-- Electric Scooters recorded the lowest vehicle-wise SLA breach rate at **20.96%**, across 3,717 SLA-eligible orders.
-- Motorcycles recorded the highest vehicle-wise SLA breach rate at **30.55%**.
+- **Electric Scooters** recorded the lowest vehicle-wise SLA breach rate at **20.96%**, across 3,717 SLA-eligible orders, accounting for **8.37%** of SLA-eligible orders.
+- **Motorcycles** recorded the highest vehicle-wise SLA breach rate at **30.55%**, across 25,798 SLA-eligible orders, accounting for **58.12%** of SLA-eligible orders, making them a significant segment for      operational attention.
 - Jam traffic showed an SLA breach rate of **46.03%**, compared with **6.91%** under low traffic conditions.
-- Festival orders showed a considerably higher SLA breach rate than non-festival orders. However, the festival category contained only 883 SLA-eligible orders.
+- Festival orders showed a considerably higher SLA breach rate than non-festival orders. However, the festival category contained **only 883** SLA-eligible orders.
 
 These findings describe observed patterns in the dataset and do not establish direct causation.
 
